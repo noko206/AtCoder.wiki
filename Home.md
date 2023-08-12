@@ -1,1 +1,1 @@
-Welcome to the AtCoder wiki!
+* [初中級者が解くべき過去問精選 100 問](https://github.com/noko206/AtCoder/wiki/%E5%88%9D%E4%B8%AD%E7%B4%9A%E8%80%85%E3%81%8C%E8%A7%A3%E3%81%8F%E3%81%B9%E3%81%8D%E9%81%8E%E5%8E%BB%E5%95%8F%E7%B2%BE%E9%81%B8-100-%E5%95%8F)
