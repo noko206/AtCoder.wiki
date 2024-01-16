@@ -30,7 +30,7 @@ https://atcoder.jp/contests/dp/submissions/49358404
 
 ↑ 行列の掛け算と累乗の計算をするライブラリを作った（パクった）。
 
-## [S - Digit Sum](https://atcoder.jp/contests/dp/tasks/dp_s)
+### [S - Digit Sum](https://atcoder.jp/contests/dp/tasks/dp_s)
 
 桁DP。
 
