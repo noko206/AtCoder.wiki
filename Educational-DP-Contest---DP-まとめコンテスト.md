@@ -69,3 +69,19 @@ $dp[i][j]:=$ $i$ 番目までで、最後が $j$ のときの場合の数
 * 順列を考える問題は挿入DPであることを疑うのがよさそう
 
 https://atcoder.jp/contests/dp/submissions/49562573
+
+### [U - Grouping](https://atcoder.jp/contests/dp/tasks/dp_u)
+
+★解説AC★<br>
+※遷移式が思いつかなかった……。
+
+部分集合の部分集合は $O(3^N)$ 。
+
+$dp[S]:=$ 集合 $S$ をいくつかのグループに分けたときの総得点の最大値。
+
+* 集合 $S$ の部分集合 $T$ を $1$ つのグループとして、部分集合 $S/T$ と合体する遷移を考える
+* 集合 $T$ は集合 $S$ の部分集合なので、 $S/T$ は $S-T$ で計算可能
+* 部分集合をループするときは ``for (int T = S; ; T = (T - 1) & S)`` と書く
+  * 終了条件や continue 条件は適宜追加する
+
+https://atcoder.jp/contests/dp/submissions/49563903
