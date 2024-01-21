@@ -55,3 +55,17 @@ $dp[i][j][smaller]:=$ $i$ 桁目まで決定したとき、 $D$ で割った余�
 * $1$ 以上 $K$ 以下の整数を考える時、 $0$ も含めて計算して、個数をあとから引くと実装が楽になりそう
 
 https://atcoder.jp/contests/dp/submissions/49359262
+
+### [T - Permutation](https://atcoder.jp/contests/dp/tasks/dp_t)
+
+★解説AC★
+
+挿入DP。
+
+$dp[i][j]:=$ $i$ 番目までで、最後が $j$ のときの場合の数
+
+* 都度 $1~i$ 番目が最後のときの場合の数を更新していく
+* その過程で累積和が必要になるのでそれで高速化する
+* 順列を考える問題は挿入DPであることを疑うのがよさそう
+
+https://atcoder.jp/contests/dp/submissions/49562573
