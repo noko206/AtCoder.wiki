@@ -85,3 +85,19 @@ $dp[S]:=$ 集合 $S$ をいくつかのグループに分けたときの総得�
   * 終了条件や continue 条件は適宜追加する
 
 https://atcoder.jp/contests/dp/submissions/49563903
+
+### [V - Subtree](https://atcoder.jp/contests/dp/tasks/dp_v)
+
+全方位木DP。
+
+ライブラリを持っていたのでペタリ。<br>
+あとは遷移式を頑張って立てる。
+
+* merge(a,b):=a*b%m（部分木同士の場合の数は独立して考えられるので掛け算で求まる）
+* add_root(a):=(a+1)%m（rootを含む部分木の全ての頂点が白の場合を考慮して+1）
+* e():=1（add_rootで+1されて白黒両方の場合の数になるため）
+
+get_vにrootが白の場合の数が含まれている点に注意して、<br>
+-1した値を答えとして出力する。
+
+https://atcoder.jp/contests/dp/submissions/49585048
