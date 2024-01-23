@@ -102,3 +102,29 @@ get_vにrootが白の場合の数が含まれている点に注意して、<br>
 -1した値を答えとして出力する。
 
 https://atcoder.jp/contests/dp/submissions/49585048
+
+### [W - Intervals](https://atcoder.jp/contests/dp/tasks/dp_w)
+
+★解説AC★
+
+in-place DP と 遅延セグ木。
+
+$dp[i][j]:=$ $i$ 番目まで、最後に $1$ を立てたのが $j$ 文字目のときのスコアの最大値
+
+これだと $dp$ 配列の空間計算量に $O(N^2)$ かかってしまうので、<br>
+以下のように in-place 化する。
+
+$dp[i]:=$ 最後に $1$ を立てたのが $i$ 文字目のときのスコアの最大値
+
+遷移式は、
+
+1. $dp[i]=max(dp[j])$ $(0 \le j < i)$
+2. $dp[j]=dp[j]+a_i$ $(l \le j \le i)$
+
+更新の順番は $i=0,1,2,...$ で、<br>
+$r=i$ となるようなスコア $a_i$ がある場合に遷移式2を行う。
+
+文字列をすべて $0$ にするとスコアは $0$ にできるので、
+スコアは $0$ 以上になる点に注意。
+
+https://atcoder.jp/contests/dp/submissions/49608858
