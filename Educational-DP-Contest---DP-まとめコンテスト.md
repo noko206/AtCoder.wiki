@@ -128,3 +128,11 @@ $r=i$ となるようなスコア $a_i$ がある場合に遷移式2を行う。
 スコアは $0$ 以上になる点に注意。
 
 https://atcoder.jp/contests/dp/submissions/49608858
+
+### [X - Tower](https://atcoder.jp/contests/dp/tasks/dp_x)
+
+★解説AC★
+
+記入中…
+
+https://atcoder.jp/contests/dp/submissions/49649052
