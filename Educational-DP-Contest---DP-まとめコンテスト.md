@@ -136,3 +136,11 @@ https://atcoder.jp/contests/dp/submissions/49608858
 記入中…
 
 https://atcoder.jp/contests/dp/submissions/49649052
+
+### [Y - Grid 2](https://atcoder.jp/contests/dp/tasks/dp_y)
+
+★解説AC★
+
+記入中…
+
+https://atcoder.jp/contests/dp/submissions/49687223
