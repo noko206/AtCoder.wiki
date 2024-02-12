@@ -133,7 +133,11 @@ https://atcoder.jp/contests/dp/submissions/49608858
 
 ★解説AC★
 
-記入中…
+一見順列を考える必要がありそうで計算量的に厳しそう。<br>
+ただ、考察を進めると最適な並び順を決定することができる。
+
+ほぼ解説を写経した。<br>
+（解説を見るのが一番わかりやすい）
 
 https://atcoder.jp/contests/dp/submissions/49649052
 
@@ -141,6 +145,16 @@ https://atcoder.jp/contests/dp/submissions/49649052
 
 ★解説AC★
 
-記入中…
+包除原理。<br>
+解説がすべて。
 
 https://atcoder.jp/contests/dp/submissions/49687223
+
+### [Z - Frog 3](https://atcoder.jp/contests/dp/tasks/dp_z)
+
+★解説AC★
+
+Convex Hull Trick。<br>
+Dynamic-Li-Chao-Treeを拝借してACした。
+
+https://atcoder.jp/contests/dp/submissions/50233226
